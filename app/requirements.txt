@@ -1,0 +1,4 @@
+# Production Runtime Dependencies
+Flask==3.0.3
+Werkzeug==3.0.3
+gunicorn==26.2.0

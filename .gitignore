@@ -24,6 +24,8 @@ venv/
 crash.log
 override.tf
 override.tf.json
+*.tfplan
+tfplan
 
 # IDE
 .vscode/
@@ -31,3 +33,4 @@ override.tf.json
 
 # OS
 .DS_Store
+token.txt
