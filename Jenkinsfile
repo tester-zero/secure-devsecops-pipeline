@@ -54,6 +54,16 @@ pipeline {
                 '''
             }
         }
+
+        stage('Bandit Security Scan') {
+            steps {
+                echo 'Scanning Python application with Bandit...'
+
+                sh '''
+                    bandit -r app -lll -iii
+                '''
+            }
+        }
     }
 
     post {
