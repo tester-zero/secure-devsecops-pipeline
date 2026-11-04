@@ -95,8 +95,6 @@ pipeline {
                 sh '''
                     docker build \
                         --platform linux/amd64 \
-                        --provenance=false \
-                        --sbom=false \
                         -t securecloud:${BUILD_NUMBER} .
                 '''
             }
